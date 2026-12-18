@@ -58,10 +58,11 @@ This section documents the visual and min–max comparison of Normalized Differe
 
 ### Datasets Compared
 - **2017:** `NDVI_T43SER_2017021_Compo.tif` (range: `-0.0211626` to `0.634927`)
-
+<img width="4961" height="3496" alt="NDVI Map Feb 2017" src="https://github.com/user-attachments/assets/fabf8d0a-c947-4bf3-962b-f4dc22be826e" />
 
 - **2026:** `NDVI_T43SER_2026021_Compo.tif` (range: `-0.00504626` to `0.692162`)
-  [NDVI Map Feb 2017.tif](https://github.com/user-attachments/files/36546619/NDVI.Map.Feb.2017.tif)
+  <img width="4961" height="3496" alt="NDVI Map Feb 2026" src="https://github.com/user-attachments/assets/eb1000f3-3e3a-4b3a-abd3-288c6e539ae9" />
+
 
 
 - **Reference Vectors:** Core sacred grove boundary (thick solid outline), inner buffer (thin solid ring), and outer buffer/extent
