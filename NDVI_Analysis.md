@@ -25,7 +25,6 @@ Red represents Band 4 (Red).
 Change the NDVI colour scheme:
 In Contents, right-click RasterC_1.-Select Symbology-Keep Primary Symbology as Stretch-Find the Color scheme dropdown-Select a colour ramp that progresses from brown/yellow to green
 Figure: NDVI distribution across Shivbari Sacred Grove and its surrounding 1-km landscape, derived from Sentinel-2 imagery acquired on 12 February 2017.
-<img width="1034" height="673" alt="Screenshot 2026-11-25 174650" src="https://github.com/user-attachments/assets/b8d908b4-95d9-4fd2-9788-92ddc683ae8a" />
 
 Map Interpretation:
 The NDVI output indicates spatial variations in vegetation greenness across the sacred grove and its surrounding landscape.
@@ -36,7 +35,6 @@ Relevance to the Study:
 This analysis establishes a baseline for assessing vegetation conditions within Shivbari Sacred Grove in relation to its surrounding industrialising landscape, where 16 industrial units have been identified within a 1-km radius.
 The 2017 NDVI assessment will serve as a reference for comparison with 2026 Sentinel-2 imagery to investigate changes in vegetation greenness over time.
 Repeat the process for 2026
-<img width="1015" height="680" alt="Screenshot 2026-11-25 172644" src="https://github.com/user-attachments/assets/0b87721a-504d-464d-a5de-9ed353b71d35" />
 
 **Alternative for calculating NDVI:**
 On the ArcGIS Pro ribbon, click the Map tab, Add data and add all 4 bands
@@ -62,7 +60,6 @@ This section documents the visual and min–max comparison of Normalized Differe
 
 - **2026:** `NDVI_T43SER_2026021_Compo.tif` (range: `-0.00504626` to `0.692162`)
   <img width="4961" height="3496" alt="NDVI Map Feb 2026" src="https://github.com/user-attachments/assets/eb1000f3-3e3a-4b3a-abd3-288c6e539ae9" />
-
 
 
 - **Reference Vectors:** Core sacred grove boundary (thick solid outline), inner buffer (thin solid ring), and outer buffer/extent
