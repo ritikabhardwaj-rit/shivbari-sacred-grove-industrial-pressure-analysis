@@ -51,3 +51,37 @@ In the Raster Functions pane, click NDVI.
 
 Select the red spectral band number (1) identified in this step for Visible Band ID
 Select the near infrared spectral band number (4) identified in this step for Infrared Band ID and create new layer.
+
+## Multi-Temporal NDVI Change Analysis (2017–2026)
+
+This section documents the visual and min–max comparison of Normalized Difference Vegetation Index (NDVI) rasters for the sacred grove study area between **2017** and **2026** in ArcGIS Pro.
+
+### Datasets Compared
+- **2017:** `NDVI_T43SER_2017021_Compo.tif` (range: `-0.0211626` to `0.634927`)
+[NDVI Map Feb 2017.tif](https://github.com/user-attachments/files/36546146/NDVI.Map.Feb.2017.tif)
+
+- **2026:** `NDVI_T43SER_2026021_Compo.tif` (range: `-0.00504626` to `0.692162`)
+  [NDVI Map Feb 2026.tif](https://github.com/user-attachments/files/36546171/NDVI.Map.Feb.2026.tif)
+
+- **Reference Vectors:** Core sacred grove boundary (thick solid outline), inner buffer (thin solid ring), and outer buffer/extent
+
+### Summary of Observed Changes
+
+| Zone / Metric | 2017 (`NDVI_T43SER_2017021_Compo.tif`) | 2026 (`NDVI_T43SER_2026021_CompositeB.tif`) | Interpretation |
+| :--- | :--- | :--- | :--- |
+| **Min NDVI** | `-0.0211626` | `-0.00504626` | Slightly higher lower bound (+0.0161)[cite: 1, 2] |
+| **Max NDVI** | `0.634927` | `0.692162` | Higher peak values (+0.0572)[cite: 1, 2] |
+| **Core Grove** | Mostly uniform yellow / pale lime-yellow | Yellow with minor warmer (orange) mottling | Broadly stable interior canopy relative to surroundings[cite: 1, 2] |
+| **Inner & Outer Buffers** | Cyan/east dominance; orange/red mainly south–southwest | Stronger contrast: deeper blue/purple pockets east–southeast and expanded orange/red clusters south, west, and northwest | Greater landscape polarization (vegetation vigor vs. low-NDVI/exposed/hydrologic features)[cite: 1, 2] |
+
+### Key Observations
+1. **Core Stability vs. Matrix Dynamics:** The most visible shifts occur outside the thick core boundary, indicating that buffer and surrounding land-cover/phenological dynamics are more variable than the interior polygon[cite: 1, 2].
+2. **Color-Ramp Caveat:** Both layers use a stretch in which warmer colors (orange/red) correspond to higher NDVI values and cooler colors (cyan/blue/purple) correspond to lower or near-zero/negative values[cite: 1, 2]. Always cite the raster min–max range alongside figure captions.
+3. **Export & Band-Index Note:** Exporting multi-band composites to GeoTIFF (`T43SER_2026021_CompositeB.tif` in `C:\Projects\Sacred_Grove_Analysis\`) preserves distinct source band indices for downstream raster-function NDVI calculations, unlike file-geodatabase composites (`T43SER_2026021_CompositeBand2`) that can display `1` across bands in the UI[cite: 1].
+
+### Limitations & Recommended Quantitative Follow-Up
+- **Stretch & Radiometry:** Independent min–max stretches do not prove real greening on their own; radiometric normalization, cloud/shadow QA, and exact acquisition-date checks are required.
+- **Next Reproducible Steps:**
+  1. Compute `ΔNDVI = NDVI_2026 - NDVI_2017` using aligned cells, CRS, and snap raster.
+  2. Run **Zonal Statistics as Table** (`MEAN`, `STD`, `MIN`, `MAX`) for the core, inner buffer, and outer buffer.
+  3. Re-render both maps with identical classification breaks and a diverging `ΔNDVI` map before finalizing release figures.
