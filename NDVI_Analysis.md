@@ -68,15 +68,15 @@ This section documents the visual and min–max comparison of Normalized Differe
 
 | Zone / Metric | 2017 (`NDVI_T43SER_2017021_Compo.tif`) | 2026 (`NDVI_T43SER_2026021_CompositeB.tif`) | Interpretation |
 | :--- | :--- | :--- | :--- |
-| **Min NDVI** | `-0.0211626` | `-0.00504626` | Slightly higher lower bound (+0.0161)[cite: 1, 2] |
-| **Max NDVI** | `0.634927` | `0.692162` | Higher peak values (+0.0572)[cite: 1, 2] |
-| **Core Grove** | Mostly uniform yellow / pale lime-yellow | Yellow with minor warmer (orange) mottling | Broadly stable interior canopy relative to surroundings[cite: 1, 2] |
-| **Inner & Outer Buffers** | Cyan/east dominance; orange/red mainly south–southwest | Stronger contrast: deeper blue/purple pockets east–southeast and expanded orange/red clusters south, west, and northwest | Greater landscape polarization (vegetation vigor vs. low-NDVI/exposed/hydrologic features)[cite: 1, 2] |
+| **Min NDVI** | `-0.0211626` | `-0.00504626` | Slightly higher lower bound (+0.0161) |
+| **Max NDVI** | `0.634927` | `0.692162` | Higher peak values (+0.0572) |
+| **Core Grove** | Mostly uniform yellow / pale lime-yellow | Yellow with minor warmer (orange) mottling | Broadly stable interior canopy relative to surroundings |
+| **Inner & Outer Buffers** | Cyan/east dominance; orange/red mainly south–southwest | Stronger contrast: deeper blue/purple pockets east–southeast and expanded orange/red clusters south, west, and northwest | Greater landscape polarization (vegetation vigor vs. low-NDVI/exposed/hydrologic features) |
 
 ### Key Observations
-1. **Core Stability vs. Matrix Dynamics:** The most visible shifts occur outside the thick core boundary, indicating that buffer and surrounding land-cover/phenological dynamics are more variable than the interior polygon[cite: 1, 2].
-2. **Color-Ramp Caveat:** Both layers use a stretch in which warmer colors (orange/red) correspond to higher NDVI values and cooler colors (cyan/blue/purple) correspond to lower or near-zero/negative values[cite: 1, 2]. Always cite the raster min–max range alongside figure captions.
-3. **Export & Band-Index Note:** Exporting multi-band composites to GeoTIFF (`T43SER_2026021_CompositeB.tif` in `C:\Projects\Sacred_Grove_Analysis\`) preserves distinct source band indices for downstream raster-function NDVI calculations, unlike file-geodatabase composites (`T43SER_2026021_CompositeBand2`) that can display `1` across bands in the UI[cite: 1].
+1. **Core Stability vs. Matrix Dynamics:** The most visible shifts occur outside the thick core boundary, indicating that buffer and surrounding land-cover/phenological dynamics are more variable than the interior polygon.
+2. **Color-Ramp Caveat:** Both layers use a stretch in which warmer colors (orange/red) correspond to higher NDVI values and cooler colors (cyan/blue/purple) correspond to lower or near-zero/negative values. Always cite the raster min–max range alongside figure captions.
+3. **Export & Band-Index Note:** Exporting multi-band composites to GeoTIFF (`T43SER_2026021_CompositeB.tif` in `C:\Projects\Sacred_Grove_Analysis\`) preserves distinct source band indices for downstream raster-function NDVI calculations, unlike file-geodatabase composites (`T43SER_2026021_CompositeBand2`) that can display `1` across bands in the UI.
 
 ### Limitations & Recommended Quantitative Follow-Up
 - **Stretch & Radiometry:** Independent min–max stretches do not prove real greening on their own; radiometric normalization, cloud/shadow QA, and exact acquisition-date checks are required.
