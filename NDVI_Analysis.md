@@ -37,3 +37,8 @@ This analysis establishes a baseline for assessing vegetation conditions within 
 The 2017 NDVI assessment will serve as a reference for comparison with 2026 Sentinel-2 imagery to investigate changes in vegetation greenness over time.
 Repeat the process for 2026
 <img width="1015" height="680" alt="Screenshot 2026-11-25 172644" src="https://github.com/user-attachments/assets/0b87721a-504d-464d-a5de-9ed353b71d35" />
+
+**Alternative for calculating NDVI:**
+On the ArcGIS Pro ribbon, click the Map tab, Add data and add all 4 bands
+Go to tools click Clip Raster
+Then go to tools and click on composite and select all the clipped bands and create composite.
