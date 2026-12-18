@@ -42,3 +42,7 @@ Repeat the process for 2026
 On the ArcGIS Pro ribbon, click the Map tab, Add data and add all 4 bands
 Go to tools click Clip Raster
 Then go to tools and click on composite and select all the clipped bands and create composite.
+Export the composite raster dataset to GeoTIFF (.tif) format to materialize all bands into a single multi-band file. Once exported, open Layer Properties > Source > Band Metadata to verify that each band has been assigned a sequential, unique Source Band Index (1–4). These indexed values are required to accurately map the Red and Near-Infrared (NIR) bands when computing the Normalized Difference Vegetation Index (NDVI) via ArcGIS Pro Raster Functions.
+On the ArcGIS Pro ribbon, click the Imagery tab. In the Analysis group, click Raster Functions.
+In the Raster Functions pane, click NDVI.
+<img width="948" height="523" alt="Screenshot 2026-12-18 113825" src="https://github.com/user-attachments/assets/727e1411-64e5-4f0e-b671-ce9d331ba3b7" />
