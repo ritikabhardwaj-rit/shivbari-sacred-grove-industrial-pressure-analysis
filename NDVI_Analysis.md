@@ -50,4 +50,4 @@ In the Raster Functions pane, click NDVI.
 <img width="948" height="523" alt="Screenshot 2026-12-18 113825" src="https://github.com/user-attachments/assets/727e1411-64e5-4f0e-b671-ce9d331ba3b7" />
 
 Select the red spectral band number (1) identified in this step for Visible Band ID
-Select the near infrared spectral band number (4) identified in this step for Infrared Band ID
+Select the near infrared spectral band number (4) identified in this step for Infrared Band ID and create new layer.
